@@ -1,0 +1,5 @@
+{
+  "name": "EventHive Ticketing",
+  "description": "A sleek and modern event management and ticketing system. Browse upcoming events, purchase tickets, and instantly receive a unique QR code for entry.",
+  "requestFramePermissions": []
+}
